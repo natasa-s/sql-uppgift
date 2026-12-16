@@ -1,0 +1,6 @@
+jupyter
+ipykernel
+pandas
+sqlalchemy>=2.0,<2.1
+pyodbc
+matplotlib
